@@ -1,23 +1,11 @@
-Hello, I'm Michael Lloyd. I am a student and work at the University of New South Wales. 
+Hello, I'm Michael Lloyd.
 
 Some of my projects you may want to check out are: 
-
-<details>
-  <summary><b>ProtoKernel (64-bit ARM/RISC-V) </b></summary>
-A custom, from-scratch, 64-bit experimental kernel. Inspired by Linux and FreeBSD, it's a proper 
-higher-half kernel that is designed to run on ARMv8 and some RISC-V devices. It's currently my main project. 
-</details>
 
 <details>
   <summary><b>Framework 13 Touchpad USB Bridge</b></summary>
   I designed some electronics for taking a Framework 13 touchpad module and bridging it to USB. Pretty
   simple firmware shim, but useful as a design. 
-</details>
-
-<details>
-  <summary><b>PicoGamePad</b></summary>
-  This was a PCB I designed, a basic game controller, that was meant to show students how 
-  to solder and work with SMD components. This didn't go anywhere, but it's kind of cool. 
 </details>
     
 <details>
