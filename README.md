@@ -3,6 +3,12 @@ Hello, I'm Michael Lloyd.
 Some of my projects you may want to check out are: 
 
 <details>
+  <summary><b>Ising annealer ASIC design</b></summary>
+  As part of a shared wafer, the RTL and synthesis for a 16x16 fully connected ising annleaing accelerator can be found.
+  It uses a 180nm GlobalFoundries process and PDK. 
+</details>
+
+<details>
   <summary><b>Framework 13 Touchpad USB Bridge</b></summary>
   I designed some electronics for taking a Framework 13 touchpad module and bridging it to USB. Pretty
   simple firmware shim, but useful as a design. 
