@@ -4,7 +4,7 @@ Some of my projects you may want to check out are:
 
 <details>
   <summary><b>Ising annealer ASIC design</b></summary>
-  As part of a shared wafer, the RTL and synthesis for a 16x16 fully connected ising annleaing accelerator can be found.
+  As part of a shared wafer, the RTL and synthesis for a 8 spin fully connected ising annleaing accelerator can be found.
   It uses a 180nm GlobalFoundries process and PDK. 
 </details>
 
